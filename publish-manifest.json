@@ -1,21 +1,21 @@
 {
-  "prepared_at": "2026-12-25T01:04:33.992Z",
-  "audit": "wind_data/98_20261224_dashboard.json",
-  "target_date": "2026-12-24",
+  "prepared_at": "2026-12-26T07:09:09.362Z",
+  "audit": "wind_data/99_20261225_dashboard.json",
+  "target_date": "2026-12-25",
   "week_range": [
     "2026-12-21",
-    "2026-12-24"
+    "2026-12-25"
   ],
-  "data_sha256": "d7a7f2a75e0b1bc97b2680fc2a3ae7eac339b3e5fad405b6af0ad963434419ee",
-  "title": "ETF资金流仪表板｜12月24日｜本周12月21日至12月24日",
+  "data_sha256": "ab2e83dcfa7bc1795d0bc996d6f0688d66aeff5f9430a1240ef065f239980065",
+  "title": "ETF资金流仪表板｜12月25日｜本周12月21日至12月25日",
   "base_path": "/etf-flow-dashboard",
   "live_url": "https://asset-insight.github.io/etf-flow-dashboard/",
   "asset_files": [
     "index-Dr8uwZuP.css",
-    "layout-segment-context-Ca4u_EA5.js",
+    "layout-segment-context-_OzGmsfg.js",
     "rolldown-runtime-S-ySWqyJ.js",
-    "index--Ue1cjzC.js",
+    "index-C616qsL1.js",
     "framework-CXnKph_e.js",
-    "updated-page-DBD3wMzX.js"
+    "updated-page-BA9Uf0Tg.js"
   ]
 }
